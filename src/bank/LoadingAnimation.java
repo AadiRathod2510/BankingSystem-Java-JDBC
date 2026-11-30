@@ -10,7 +10,6 @@ public class LoadingAnimation {
                 i--;
             }
             System.out.println();
-
         }
         catch (InterruptedException e){
             System.out.println(e.getMessage());
